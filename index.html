@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder App</title>
+    <link rel="stylesheet" href="style.css">
+     <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-utensils"></i> Recipe Finder</h1>
+            <p>Find delicious recipes from around the world</p>
+        </header>
+
+        <p class="api-link">Data from <a href="https://www.themealdb.com/api.php"> TheMealDB 🧑‍🍳</a> </p>
+
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search for meals or keywords">
+            <button id="search-btn"> search</button>
+        </div>
+
+        <div id="error-container" class="hidden" >
+            <p>No meals found. Try another search term!</p>
+        </div>
+
+        <div id="result-heading"></div>
+
+        <div id="meals" class="meals-container"></div>
+
+        <div id="meal-details" class="hidden">
+            <button id="back-btn"><i class="fas fa-arrow-left"></i> Back to recipes</button>
+
+            <div class="meal-details-content"></div>
+        </div>
+    </div>
+
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-about">
+            <h3><i class="fas fa-utensils"></i> Recipe Finder</h3>
+
+            <p>
+                Discover delicious recipes from around the world.
+                Find your favourite meals and enjoy cooking
+                something special every day!
+            </p>
+        </div>
+
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <a href="https://www.instagram.com/pritamghosh0502?knvt=MWQxc3p6c3FzbTNyZA==" target="_blank"
+                   aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="https://twitter.com/" target="_blank"
+                   aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+
+                <a href="https://www.facebook.com/share/1FHCDmNV3F/" target="_blank"
+                   aria-label="Facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/pritam-ghosh-6489363b9?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"
+                   aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+            </div>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+
+            <p>
+                <i class="fas fa-phone"></i>
+                <a href="tel:+918388840402">+91 8388840402</a>
+            </p>
+
+            <p>
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:pritamghosh0502@gmail.com">
+                    pritamghosh0502@gmail.com
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            &copy; 2026 Recipe Finder. All Rights Reserved.
+            Made with <i class="fas fa-heart"></i>
+        </p>
+    </div>
+
+</footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
